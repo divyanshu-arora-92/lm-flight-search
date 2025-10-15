@@ -1,0 +1,42 @@
+find me a flight from <origin> to <destination>
+i need a flight to be booked from <origin> to <destination>
+i want a flight booked from <origin> to <destination>
+get me a flight booked from <origin> to <destination>
+i want to fly southwest from <origin> to <destination>
+i need you to book me a flight from <origin> to <destination>
+can you find me a flight from <origin> to <destination>
+fly me from <origin> to <destination>
+book a flight from <origin> to <destination>
+i'd like a flight from <origin> to <destination>
+i need to get from <origin> to <destination>
+i need a flight from <origin> to <destination>
+could you get me a flight from <origin> to <destination>
+reserve me a flight from <origin> to <destination>
+find me a flight from <origin> to <destination>
+get me a flight from <origin> to <destination>
+confirm a flight for me from <origin> to <destination>
+make reservation from <origin> to <destination>
+<origin> to <destination> flight ticket
+buy ticket <origin> to <destination>
+schedule flight from <origin> to <destination>
+i need you to get me a flight booked from <origin> to <destination>
+i need a flight booked from <origin> to <destination>
+i am wanting you to book me a flight from <origin> to <destination>
+please get me a flight booked from <origin> to <destination>
+book me a flight from <origin> to <destination>
+book me a place to <destination> from <origin>
+can you book me a flight to <destination> from <origin>
+i need a flight on delta from <origin> to <destination>
+i need to book a flight on jet to <destination> from <origin>
+i want a flight from <origin> to <destination>
+get me a flight from <origin> to <destination>
+"i'm fly out from <origin> to <destination>
+book me a flight from <origin> to <destination>
+i need a flight from <origin> to <destination>
+can i fly from <origin> to <destination>
+book a flight from <origin> to <destination>
+find me a flight from <origin> to <destination>
+make sure i get a indigo flight from <origin> to <destination>
+schedule a flight from <origin> to <destination>
+i want to fly to <destination> from <origin>
+i need a flight for under 300 from <origin> to <destination>

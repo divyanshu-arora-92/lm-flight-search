@@ -1,0 +1,89 @@
+Please locate a flight from <origin> to <destination>.
+Could you locate a flight for me from <origin> to <destination>?
+Could you arrange a flight booking from <origin> to <destination>, please?
+I need to book a flight from <origin> to <destination>.
+I require booking a flight from <origin> to <destination>.
+I would like to book a flight from <origin> to <destination>.
+I would like to arrange a flight reservation from <origin> to <destination>.
+Book a flight for me from <origin> to <destination>.
+Could you please arrange a flight reservation for me from <origin> to <destination>?
+I would like to travel from <origin> to <destination>.
+I wish to travel southwest from <origin> to <destination>.
+I would like to travel to <destination> from <origin>.
+Could you help me arrange a flight booking from <origin> to <destination>?
+Can you help me with booking a flight from <origin> to <destination>?
+Could you please arrange a flight for me from <origin> to <destination>?
+Take me from <origin> to <destination>
+Please take me from <origin> to <destination>
+Arrange a flight from <origin> to <destination>.
+Please book a flight from <origin> to <destination>.
+Reserve a flight from <origin> to <destination>
+I wish to book a flight from <origin> to <destination>.
+I want to book a flight from <origin> to <destination>.
+I am interested in booking a flight departing from <origin> and arriving at <destination>.
+I need to travel from <origin> to <destination>.
+I have to travel from <origin> to <destination>.
+I require a flight from <origin> to <destination>.
+Can you book a flight for me from <origin> to <destination>?
+Could you please find a flight for me from <origin> to <destination>?
+Could you book a flight for me from <origin> to <destination>?
+Please find a flight for me from <origin> to <destination>.
+Please search for a flight from <origin> to <destination>.
+Find a flight from <origin> to <destination>.
+Please find a flight from <origin> to <destination>.
+Could you help me find a flight from <origin> to <destination>?
+Can you verify a flight for me that goes from <origin> to <destination>?
+Please confirm a flight for me from <origin> to <destination>.
+Could you please verify a flight for me from <origin> to <destination>?
+Please book a reservation for travel from <origin> to <destination>.
+Please book a reservation from <origin> to <destination>.
+Flight ticket from <origin> to <destination>
+Flight ticket from <origin> to <destination>.
+Purchase a ticket from <origin> to <destination>.
+Book a flight from <origin> to <destination>.
+Please arrange the flight from <origin> to <destination>.
+I need you to book a flight for me from <origin> to <destination>.
+I require you to book a flight for me from <origin> to <destination>.
+Can you arrange a flight for me from Dallas to Miami?
+Could you assist me in booking a flight from Dallas to Miami?
+I require a flight reservation from <origin> to <destination>.
+I would like you to arrange a flight for me from <origin> to <destination>.
+I want you to book a flight for me from <origin> to <destination>.
+Can you book a flight for me from <origin> to <destination>, please?
+Kindly book a flight for me from <origin> to <destination>.
+Kindly arrange a flight reservation for me from <origin> to <destination>.
+Please arrange a flight for me from <origin> to <destination>.
+I would like to request a flight booking from <origin> to <destination>.
+Please arrange a reservation for me to travel from <origin> to <destination>.
+Please arrange a booking for me from <origin> to <destination>.
+Could you please arrange a reservation for me to travel from <origin> to <destination>?
+Could you arrange a flight for me from <origin> to <destination> please?
+Could you reserve a flight for me from <origin> to <destination>?
+Could you help me in booking a flight from <origin> to <destination>?
+I require a Delta flight from <origin> to <destination>.
+I am looking for a Delta flight from <origin> to <destination>.
+I need to make a flight reservation with Jet to travel from <origin> to <destination>.
+I have to reserve a flight on Jet to <destination> from <origin>.
+I require to reserve a flight on a jet to <destination> from <origin>.
+I would like to book a flight from <origin> to <destination> with Indigo.
+I need a flight booking from <origin> to <destination> with Indigo airlines.
+I am looking for a flight from <origin> to <destination> with Indigo Airlines.
+I am flying from <origin> to <destination>.
+I'm flying from <origin> to <destination>.
+I am departing from <origin> to <destination>.
+I would like to request a flight reservation from <origin> to <destination>.
+I am looking for a flight from <origin> to <destination>.
+I require a flight ticket from <origin> to <destination>.
+Is it possible for me to travel by air from <origin> to <destination>?
+Find a flight from <origin> to <destination>.
+Book a flight from <origin> to <destination>.
+I would like to book a flight from <origin> to <destination>.
+Can you look for a flight from <origin> to <destination> for me?
+Could you please locate a flight from <origin> to <destination>?
+Ensure that I book a flight on Indigo Airlines from <origin> to <destination>.
+Please ensure that I book an Indigo flight from <origin> to <destination>.
+Ensure that I book an Indigo flight from <origin> to <destination>.
+I would like to find a flight from <origin> to <destination> .
+I wish to travel to <destination> from <origin>.
+I am looking to travel to <destination> from <origin>.
+I am looking for a flights from <origin> to <destination>.

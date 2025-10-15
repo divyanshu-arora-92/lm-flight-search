@@ -1,0 +1,36 @@
+get me flight from <origin> to <destination> on <depart_date> i'm coming back <return_date>
+book a flight from <origin> to <destination> on <depart_date> and returning on <return_date>
+need airplane ridge from <origin> to <destination> leaving on the <depart_date> and returning on the <return_date>
+book a flight from <origin> to <destination> on the <depart_date> and returning on the <return_date>
+book a flight from <origin> to <destination> on <depart_date> and returning <return_date>
+book a flight from <origin> to <destination> on <depart_date> and returning on <return_date>
+compare prices for flights from <origin> to <destination> leaving <depart_date> returning <return_date>
+help me find a roundtrip flight for <return_date> from <origin> to <destination>
+buy tickets for a flight from <origin> to <destination> on <depart_date>, returning on <return_date>
+book flights for me from <origin> to <destination> on <depart_date>, returning on <return_date>
+i need to book a roundtrip flight from <origin> to <destination> from <depart_date> to <return_date>
+search for a flight from <origin> to <destination> on <depart_date>, returning on <return_date>
+list roundtrip flights available from <origin> to <destination> from <depart_date> to <return_date>
+buy a flight for me from <origin> to <destination> on <depart_date>, returning on <return_date>
+can you show me roundtrip flights from <origin> to <destination> from <depart_date> to <return_date>
+find me a flight from <origin> to <destination> on <depart_date>, returning on <return_date>
+what are some roundtrip flights from <origin> to <destination> from <depart_date> to <return_date>
+i want to buy a plane ticket to travel from <origin> to <destination> on the <depart_date> i need a return flight on <return_date>
+i need to take a flight from <origin> to <destination> on <depart_date> and i need to get back by the <return_date>
+i want to book a flight reservation from <origin> to <destination> on <depart_date> and i want to come back on the <return_date>
+i want to book a flight from <origin> to <destination> on <depart_date> and returning on <return_date>
+i need to book a flight from <origin> to <destination> on <depart_date> and returning on the <return_date>
+buy a flight from <origin> to <destination> on <depart_date> that returns on the <return_date>, please
+purchase a flight from <origin> to <destination> on <depart_date> that returns on <return_date>, please
+purchase a flight from <origin> to <destination> on <depart_date> and returning on <return_date>
+buy a flight from <origin> to <destination> on <depart_date> that returns on <return_date>
+book a flight from <origin> to <destination> on <depart_date> and returning on <return_date>
+show me roundtrip flights from <origin> to <destination> for <depart_date> and <return_date>
+i am needing you to look up roundtrip flight from <origin> to <destination> for <depart_date> and <return_date>
+could you check and let me know roundtrip flights from <origin> to <destination> for <depart_date> and <return_date>
+would you look up roundtrip flights from <origin> to <destination> for <depart_date> and <return_date>
+get me roundtrip flight information for flights from <origin> to <destination> for <depart_date> and <return_date>
+i want to a book a roundtrip flight from <origin> to <destination> departing on <depart_date> and returning on <return_date>
+i'm looking for a flight from <origin> to <destination> on <depart_date> and a return on <return_date>
+i'm looking for flights that depart on the <depart_date> and return on <return_date> from <origin> to <destination>
+are there any roundtrip flights from <origin> to <destination> that depart on <depart_date> and return on the <return_date>

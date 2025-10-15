@@ -1,0 +1,104 @@
+city_or_airport_variant,iata_code
+Delhi,DEL
+Mumbai,BOM
+Bengaluru,BLR
+Chennai,MAA
+Hyderabad,HYD
+Kolkata,CCU
+Ahmedabad,AMD
+Pune,PNQ
+Goa,GOI
+Jaipur,JAI
+Lucknow,LKO
+Trivandrum,TRV
+Cochin,COK
+Nagpur,NAG
+Indore,IDR
+Chandigarh,IXC
+Bhubaneswar,BBI
+Patna,PAT
+Varanasi,VNS
+Surat,STV
+Delhi,DEL
+Mumbai,BOM
+Bengaluru,BLR
+Chennai,MAA
+Hyderabad,HYD
+Kolkata,CCU
+Ahmedabad,AMD
+Pune,PNQ
+Goa,GOI
+Jaipur,JAI
+Lucknow,LKO
+Trivandrum,TRV
+Cochin,COK
+Nagpur,NAG
+Indore,IDR
+Chandigarh,IXC
+Bhubaneswar,BBI
+Patna,PAT
+Varanasi,VNS
+Surat,STV
+Delhi,DEL
+Mumbai,BOM
+Bengaluru,BLR
+Chennai,MAA
+Hyderabad,HYD
+Kolkata,CCU
+Ahmedabad,AMD
+Pune,PNQ
+Goa,GOI
+Jaipur,JAI
+Indira Gandhi International Airport,DEL
+Chhatrapati Shivaji Maharaj International Airport,BOM
+Kempegowda International Airport,BLR
+Chennai International Airport,MAA
+Rajiv Gandhi International Airport,HYD
+IGI,DEL
+Bombay,BOM
+Bangalore,BLR
+Madras,MAA
+Hyd,HYD
+Calcutta,CCU
+Amdavad,AMD
+Poona,PNQ
+London,LON
+Heathrow,LHR
+Gatwick,LHW
+New York,NYC
+John F Kennedy,JFK
+Los Angeles,LAX
+Paris,CDG
+Dubai,DXB
+Singapore,SIN
+Hong Kong,HKG
+Tokyo,HND
+Frankfurt,FRA
+Sydney,SYD
+Toronto,YYZ
+San Francisco,SFO
+Chicago,ORD
+Istanbul,IST
+Doha,DOH
+Bangkok,BKK
+Seoul,ICN
+Amsterdam,AMS
+Zurich,ZRH
+Johannesburg,JNB
+London,LHR
+New York,JFK
+Los Angeles,LAX
+Paris,CDG
+Dubai,DXB
+Singapore,SIN
+Hong Kong,HKG
+Tokyo,TYO
+Frankfurt,FRA
+Sydney,SYD
+Heathrow Airport,LHR
+John F. Kennedy International Airport,JFK
+Los Angeles International Airport,LAX
+JFK Air,JFK
+NYC,NYC
+LA,LAX
+DXB,DXB

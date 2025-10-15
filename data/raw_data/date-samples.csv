@@ -1,0 +1,37 @@
+depart_date,return_date,depart_date_iso,return_date_iso,tag
+21st feb,27th feb 2026,2026-02-21,2026-02-27,date_absolute
+Apr-18,Apr-25,2026-04-18,2026-04-25,date_absolute
+5.21,28,2026-05-21,2026-05-28,date_absolute
+06 04,06 10,2026-06-04,2026-06-10,date_absolute
+july 4th,july 10th,2026-07-04,2026-07-10,date_absolute
+april the 1st,april 5th,2026-04-01,2026-04-05,date_absolute
+Aug-01,Aug-20,2026-08-01,2026-08-20,date_absolute
+May-20,may 25th,2026-05-20,2026-05-25,date_absolute
+Jun-05,Jun-12,2026-06-05,2026-06-12,date_absolute
+Mar-01,5,2026-03-01,2026-03-05,date_absolute
+Nov-10,20,2025-11-10,2025-11-20,date_absolute
+"jan,05","jan,12",2026-01-05,2026-01-12,date_absolute
+Feb-14,Feb-20,2026-02-14,2026-02-20,date_absolute
+25,Mar-30,2026-03-25,2026-03-30,date_absolute
+9,Jul-15,2026-07-09,2026-07-15,date_absolute
+first tuesday of march,last sunday of march,2026-03-03,2026-03-29,date_relative
+first monday april,first monday may,2026-04-06,2026-05-04,date_relative
+2nd thursday may,july last day,2026-05-14,2026-07-31,date_relative
+1st friday of december,28th,2025-12-05,2025-12-28,date_relative
+monday,wednesday,2025-10-20,2025-10-22,date_relative
+wednesday,monday,2025-10-15,2025-10-20,date_relative
+next monday,friday,2025-10-20,2025-10-24,date_relative
+tomorrow,1st,2025-10-15,2025-11-01,date_relative
+next week,8,2025-10-21,2025-11-08,date_relative
+3rd,15th,2025-11-03,2025-11-15,date_relative
+16th,20th,2025-10-16,2025-10-20,date_relative
+tomorrow,next monday,2025-10-15,2025-10-20,date_relative
+next friday,28-Oct,2025-10-17,2025-10-28,date_relative
+saturday,next wednesday,2025-10-18,2025-10-22,date_relative
+next week,friday,2025-10-21,2025-10-24,date_relative
+day after tommorrow,18th,2025-10-16,2025-10-18,date_relative
+sunday,monday,2025-10-19,2025-10-20,date_relative
+5th,saturday,2025-11-05,2025-11-08,date_relative
+6th,10th,2025-11-05,2025-11-10,date_relative
+3,7th,2025-11-03,2025-11-07,date_relative
+2nd,8,2025-11-02,2025-11-08,date_relative

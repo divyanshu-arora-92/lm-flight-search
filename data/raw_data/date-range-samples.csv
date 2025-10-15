@@ -1,0 +1,31 @@
+date_range,depart_date,return_date,depart_date_iso,return_date_iso,tag
+june 5th to 8th,5th june,8th june,2026-06-05,2026-06-08,date_absolute
+june 5 - 8,5th june,8th june,2026-06-05,2026-06-08,date_absolute
+april 1st to the 7th,1st april,7th april,2026-04-01,2026-04-07,date_absolute
+february 23rd to february 28th,23rd february,28th february,2026-02-23,2026-02-28,date_absolute
+march first to march fifth,1st march,5th march,2026-03-01,2026-03-05,date_absolute
+5/2 to 5/8,2nd may,8th may,2026-05-02,2026-05-08,date_absolute
+3/28 to 4/5,28th march,5th april,2026-03-28,2026-04-05,date_absolute
+may 7th through the 20th,7th may,20th may,2026-05-07,2026-05-20,date_absolute
+july 25th through the 29th,25th july,29th july,2026-07-25,2026-07-29,date_absolute
+from august 3rd through august 25th,3rd august,25th august,2026-08-03,2026-08-25,date_absolute
+from march 2 to march 10,2nd march,10th march,2026-03-02,2026-03-10,date_absolute
+Nov 29th - Dec 2nd,29th Nov,2nd Dec,2025-11-29,2025-12-02,date_absolute
+12/31 to 1/3,31st Dec,3rd Jan,2025-12-31,2026-01-03,date_absolute
+Sept 22nd to Sept 24th,22nd Sept,24th Sept,2026-09-22,2026-09-24,date_absolute
+4/30 to 5/2,30th April,2nd May,2026-04-30,2026-05-02,date_absolute
+ ,3rd,7th,2025-11-03,2025-11-07,date_relative
+5th though 8th,5th,8th,2025-11-05,2025-11-08,date_relative
+4th though the 8th,4th,8th,2025-11-04,2025-11-08,date_relative
+8th to the 16th,8th,16th,2025-11-08,2025-11-16,date_relative
+24th to the 30th,24th,30th,2025-10-24,2025-10-30,date_relative
+thursday to monday,thursday,monday,2025-10-16,2025-10-20,date_relative
+friday to tuesday,friday,tuesday,2025-10-17,2025-10-21,date_relative
+friday to 4th of next month,friday,4th,2025-10-17,2025-11-04,date_relative
+Mon to Fri,Monday,Friday,2025-10-20,2025-10-27,date_relative
+tomorrow for 5 days,tomorrow,tomorrow + 5,2025-10-15,2025-10-20,date_relative
+day after tomorrow for 8 days,day after tomorrow,day after tomorrow + 8,2025-10-16,2025-10-24,date_relative
+tomorrow for 1 month,tomorrow,tomorrow+30,2025-10-15,2025-11-15,date_relative
+8 returning 14,8th,14th,2025-11-08,2025-11-14,date_relative
+6 returing 8,6th,8th,2025-11-06,2025-11-08,date_relative
+monday returining 1st of next month,monday,1st of next month,2025-10-20,2025-11-01,date_relative

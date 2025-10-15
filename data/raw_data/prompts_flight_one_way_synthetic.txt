@@ -1,0 +1,137 @@
+Could you locate a flight from <origin> to <destination> departing on the <depart_date>?
+Could you search for a flight for me from <origin> to <destination> for the <depart_date>?
+I require a flight departing from <origin> and arriving at <destination> on the <depart_date>.
+I require a flight booking from <origin> to <destination> for the date <depart_date>.
+I require a flight departing from <origin> to <destination> on the <depart_date>.
+I require a flight from <origin> to <destination> on the <depart_date>.
+I need to locate a flight departing on <depart_date> from <origin> to <destination>.
+I am looking to book a flight departing on <depart_date> from <origin> to <destination>.
+I am searching for a flight from <origin> to <destination> on <depart_date>.
+I require a flight from <origin> to <destination> departing on <depart_date>.
+I need to book a flight from <origin> to <destination> on <depart_date>.
+I need to book a flight from <origin> to <destination> for <depart_date>.
+I need to book a flight from <origin> to <destination> on <depart_date>.
+Please arrange a flight for me from <origin> to <destination> on <depart_date>.
+Please book a flight for me from <origin> to <destination> on <depart_date>.
+Search for a flight departing from <origin> and arriving at <destination> on <depart_date>.
+Search for a flight from <origin> to <destination> on <depart_date>
+Could you tell me if there are any flights departing from <origin> and arriving at <destination> on <depart_date>?
+Are there any flights from <origin> to <destination> on <depart_date>?
+Look for a flight departing from <origin> to <destination> on <depart_date>.
+Look for a flight from <origin> to <destination> on <depart_date>.
+Locate a flight from <origin> to <destination> departing on <depart_date>.
+Please search for a flight from <origin> to <destination> for <depart_date>.
+Could you provide me with the available flights from <origin> to <destination> for <depart_date>?
+Can you provide me with the flights you have from <origin> to <destination> on <depart_date>?
+Could you inform me about the flights departing from <origin> to <destination> on <depart_date>?
+Could you inform me about the flights available from <origin> to <destination> on <depart_date>?
+Inform me about the available flights from <origin> to <destination> on <depart_date>.
+Please inform me about the available flights from <origin> to <destination> on <depart_date>.
+I want to find out which flights are offered from <origin> to <destination> on <depart_date>.
+I want to find out which flights are available from <origin> to <destination> on <depart_date>.
+Book a flight from <origin> to <destination> on <depart_date>.
+Please find a flight for me from <origin> to <destination> on <depart_date>.
+I will travel from <origin> to <destination> on the <depart_date>.
+I will travel from <origin> to <destination> on <depart_date>.
+I am going from <origin> to <destination> on <depart_date>.
+I am going to <destination> from <origin> on <depart_date>.
+I will be flying from <origin> to <destination> on <depart_date>.
+I will be taking a flight from <origin> to <destination> on <depart_date>.
+I will depart from <origin> and travel to <destination> on <depart_date>.
+I will depart from <origin> and head to <destination> on <depart_date>.
+Could you search for a flight departing from <origin> following <destination> on the date of <depart_date>?
+Could you search for a flight departing from <origin> after <destination> on the <depart_date>?
+I am looking for a flight from <origin> to <destination> departing on <depart_date>.
+I require a flight from <origin> to <destination> on <depart_date>.
+I require a flight departing from <origin> following <destination> on the <depart_date>.
+I am looking for a flight from <origin> to <destination> on <depart_date>.
+I am looking to book a flight from <origin> to <destination> on <depart_date>.
+I am looking for a flight departing on <depart_date> from <origin> to <destination>.
+I want to search for a flight departing on <depart_date> from <origin> to <destination>.
+I am seeking a flight from <origin> to <destination> on <depart_date>.
+I need to book a flight departing from <origin> and arriving at <destination> on the <depart_date>.
+I need to book a flight from <origin> to <destination> on the <depart_date>.
+I need to book a flight departing from <origin> to <destination> on the <depart_date>.
+I need to catch a flight from <origin> to <destination> on the <depart_date>.
+I need a flight booked from <origin> to <destination> for <depart_date>.
+Book a flight from <origin> to <destination> for <depart_date>.
+Book a flight from <origin> to <destination> on <depart_date>.
+Search for a flight from <origin> to <destination> on <depart_date>.
+Search for a flight departing from <origin> to <destination> on <depart_date>.
+Are flights available from <origin> to <destination> departing on <depart_date>?
+Are flights available from <origin> to <destination> on <depart_date>?
+Search for a flight departing from <origin> heading to <destination> on <depart_date>.
+Search for a flight departing from <origin> to <destination> on <depart_date>
+Locate a flight departing from <origin> and arriving at <destination> on <depart_date>.
+Please locate a flight from <origin> to <destination> departing on <depart_date>.
+Please locate a flight for me from <origin> to <destination> for <depart_date>.
+I need to book a flight from <origin> to <destination> departing on <depart_date>.
+I have to book a flight from <origin> to <destination> on <depart_date>.
+I need to book a flight from <origin> to <destination> for <depart_date>.
+I need to catch a flight from <origin> to <destination> on <depart_date>.
+Can you provide me with the available flights from <origin> to <destination> on <depart_date>?
+Do you want me to show you the flights available from <origin> to <destination> on <depart_date>?
+Can you provide me with the flights available from <origin> to <destination> on <depart_date>?
+Can you provide me with the flights that are available from <origin> to <destination> on <depart_date>?
+Could you inform me about the available flights from <origin> to <destination> on <depart_date>?
+Can you tell me about the flights from <origin> to <destination> on <depart_date>?
+Kindly inform me about the available flights from <origin> to <destination> on <depart_date>.
+Can you inform me about the flights available from <origin> to <destination> on <depart_date>?
+Can you provide information on the available thefts from <origin> to <destination> on <depart_date>?
+Can you tell me which flights are available from <origin> to <destination> on <depart_date>?
+Can you provide information about the flights available from <origin> to <destination> on <depart_date>?
+Book a flight from <origin> to <destination> for <depart_date>, please.
+Please find a flight for <depart_date> from <origin> to <destination>.
+Find a flight from <origin> to <destination> departing on <depart_date>.
+Please book a flight from <origin> to <destination> on <depart_date>.
+Please book a flight from <origin> to <destination> on <depart_date> for me.
+I will be journeying from <origin> to <destination> on the <depart_date>.
+I will be traveling from <origin> to <destination> on the <depart_date>.
+I am planning to travel from <origin> to <destination> on the <depart_date>.
+I am traveling from <origin> to <destination> on <depart_date>.
+My destination is <destination>, departing from <origin> on <depart_date>.
+I am heading from <origin> to <destination> on <depart_date>.
+I am flying from <origin> to <destination> on <depart_date>.
+I travel from <origin> to <destination> on <depart_date>.
+I am going to <origin> and <destination> on <depart_date>.
+Can you find a flight from <origin> after <destination> on the <depart_date>
+I need a <origin> flight to <destination> on <depart_date>
+I need a flight from <origin> after <destination> on the <depart_date>
+I want to find a flight on the <depart_date> <origin> <destination>
+I would like to find a flight on the <depart_date> from <origin> to <destination>
+On <depart_date>, I'm looking for a <origin> flight to <destination>
+I need to take out a flight from <origin> to <destination> on the <depart_date>
+I have to get a flight out of <origin> to <destination> on the <depart_date>
+Restore me a <origin> flight to <destination> on <depart_date>
+Book me a flight from <origin> to <destination> on <depart_date>
+Reserve a <origin> to <destination> flight in <depart_date>
+Look for a flight from <origin> to <destination> on <depart_date>
+Look for a flight from <origin> after <destination> to <depart_date>
+Are there flights out of <origin> to <destination> on <depart_date>
+Are there flights from <origin> to <destination> to <depart_date>
+Look for a flight from <origin> to <destination> on <depart_date>
+Look for a flight from <origin> for <destination> on <depart_date>
+Find me a flight from <origin> to <destination> on <depart_date>
+Find me a flight from <origin> to <destination> on <depart_date>
+I need to take out a flight from <origin> to <destination> on <depart_date>
+I have to get a flight out of <origin> to <destination> on <depart_date>
+Would you like to give me available flights out of <origin> to <destination> on <depart_date>
+Would you give me available flights from <origin> to <destination> on <depart_date>
+Would you like to let me know which flights are available from <origin> to <destination> on <depart_date> for
+I would let me know which flights from <origin> to <destination> on <depart_date> are available
+Let me know what flights there are flights from <origin> to <destination> on <depart_date>
+Let me know which flights there are from <origin> to <destination> on <depart_date>
+I would like to know which thefts are available on <origin> in <destination> on <depart_date>
+I would like to know which flights from <origin> to <destination> on <depart_date> are available
+Get me a flight for <depart_date> to <destination> since <origin>
+Get me a flight for <depart_date> to <destination> from <origin>
+Get me a flight to <depart_date> to <destination> from <origin>
+I'm going to travel from <origin> to <destination> on the <depart_date>
+I will be traveling from <origin> to <destination> on the <depart_date>
+I"m head to <origin> and I go to <destination> <depart_date>
+I am aimed at <origin> and going to <destination> <depart_date>
+I go to a flight from <origin> and I go to <destination>, on <depart_date>
+I drive on a flight from <origin> and go to <destination>, to <depart_date>
+I will leave to <origin> and go to <destination> on <depart_date>
+I go to <origin> and go to <destination> on <depart_date>
+I will go to <origin> and I will go to <destination> in <depart_date>

@@ -1,0 +1,23 @@
+can you find me a flight from <origin> to <destination> on the <depart_date>
+i need a flight from <origin> to <destination> on the <depart_date>
+i need a flight from <origin> to <destination> on the <depart_date>
+i want to find a flight on the <depart_date> from <origin> to <destination>
+on the <depart_date> i am looking for a flight from <origin> to <destination>
+i need to get a flight out of <origin> to <destination> on the <depart_date>
+i need to get a flight out of <origin> to <destination> <depart_date>
+i need to get a flight out of <origin> to <destination> on <depart_date>
+book me a flight out of <origin> to <destination> on <depart_date>
+look for a flight out of <origin> to <destination> on <depart_date>
+are there any flights out of <origin> to <destination> on <depart_date>
+search for a flight out of <origin> to <destination> on <depart_date>
+find me a flight out of <origin> to <destination> on <depart_date>
+i am needing to get a flight out of <origin> to <destination> on <depart_date>
+would you give me available flights out of <origin> to <destination> on <depart_date>
+would you let me know what flights are available out of <origin> to <destination> on <depart_date> for
+let me know what flights there are out of <origin> to <destination> on <depart_date>
+i would like to know what flights are available out of <origin> to <destination> on <depart_date>
+get me a flight for <depart_date> to <destination> from <origin>
+"i'll be travelling from <origin> headed to <destination> on the <depart_date>
+"i"m headed out to <origin> and going to <destination> <depart_date>
+"i'm going on a flight from <origin> and going to <destination>, on <depart_date>
+"i'll leave to <origin> and go to <destination> on <depart_date>

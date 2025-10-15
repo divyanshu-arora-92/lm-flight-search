@@ -1,0 +1,22 @@
+can you find me a round trip flight from <origin> to <destination> on the <date_range>
+can you look for a <origin> to <destination> round trip flight for the <date_range>
+i need a flight from <origin> to <destination> round trip for the <date_range>
+i want to find a round trip flight from <origin> to <destination> on the <date_range>
+i need a flight from the <date_range> round rip from <origin> to <destination>
+find me a flight from <origin> to <destination> for <date_range>
+i need an airline ticket for a round trip flight from <origin> to <destination> for the dates of <date_range>
+i'm looking for a back and forth flight from <origin> to <destination> for <date_range>
+i'm exploring a possible cycle flight from <origin> to <destination> for <date_range>
+i'm seeking a full circle flight from <origin> to <destination> for <date_range>
+i'm searching for a 2-way flight from <origin> to <destination> for <date_range>
+i'm striving to find a 2-way flight from <origin> to <destination> for <date_range>
+for the dates <date_range>, find me round trip air tickets from <origin> to <destination>
+what airlines have flights round trip on <date_range> from <origin> to <destination>
+i'm looking for a roundtrip flight from <origin> to <destination> <date_range>
+i'm looking for a roundtrip flight from <origin> to <destination> for <date_range>
+i need a roundtrip flight for <date_range> from <origin> to <destination>
+can you find me a roundtrip flight from <origin> to <destination> for <date_range>
+i'm going to <destination> from <origin> on <date_range>, and need you to find me a roundtrip flight
+i want to find a roundtrip flight from <origin> to <destination> from <date_range>
+find me a roundtrip flight from <origin> to <destination> <date_range>
+what roundtrip flights from <origin> to <destination> are available from <date_range>
